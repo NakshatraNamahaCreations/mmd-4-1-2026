@@ -761,7 +761,9 @@ You must provide one of the following:
                       <p style={{ fontSize: "13px", marginBottom: "5px" }}>
                         - Aadhar Card
                       </p>
-               
+                         <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - DOB Proof 
+                      </p>
 
                       <h5
                         style={{
@@ -779,7 +781,52 @@ You must provide one of the following:
                       <p style={{ fontSize: "13px", marginBottom: "5px" }}>
                         - Existing Pan copy
                       </p>
-                 
+                         <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - DOB Proof
+                      </p>
+
+                      <h5
+                        style={{
+                          fontSize: "16px",
+                          fontWeight: "bold",
+                          marginBottom: "10px",
+                        }}
+                      >
+                        Accepted Proof of Birth Documents
+You must provide one of the following
+                      </h5>
+
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Birth Certificate issued by Municipality
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Passport
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Driving License
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Voter ID
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Government-issued Photo ID
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Pension Payment Order
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Marriage Certificate
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Matriculation Certificate
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Domicile Certificate
+                      </p>
+                      <p style={{ fontSize: "13px", marginBottom: "5px" }}>
+                        - Affidavit stating date of birth
+                      </p>
+
 
                     </div>
                   </div>
